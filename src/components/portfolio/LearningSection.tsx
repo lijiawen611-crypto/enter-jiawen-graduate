@@ -16,13 +16,19 @@ const LearningSection = () => {
     }
   ];
 
+  const adviceColors = [
+    "text-card-purple",
+    "text-card-lime", 
+    "text-rose-400"
+  ];
+
   return (
     <section id="learning" className="py-8">
       {/* Title */}
       <div className="card-dark rounded-3xl p-8 md:p-10 mb-4">
         <div className="flex items-center gap-3 mb-4">
-          <BookOpen className="w-6 h-6 text-white/60" />
-          <span className="text-xs uppercase tracking-widest text-white/60">LEARNING REVIEW</span>
+          <BookOpen className="w-6 h-6 text-card-purple" />
+          <span className="text-xs uppercase tracking-widest text-card-lime">LEARNING REVIEW</span>
         </div>
         <h2 className="text-2xl md:text-3xl font-bold text-white">
           学习复盘：AI 编程课心得与建议
@@ -34,7 +40,7 @@ const LearningSection = () => {
         {insights.map((item, index) => (
           <div key={index} className={`rounded-3xl p-6 ${index === 0 ? 'card-purple' : index === 1 ? 'card-lime' : 'card-gray'}`}>
             <h3 className="text-lg font-bold text-foreground mb-3 flex items-center gap-2">
-              <span className="w-2 h-2 bg-foreground/60 rounded-full" />
+              <span className={`w-3 h-3 rounded-full ${index === 0 ? 'bg-foreground' : index === 1 ? 'bg-foreground' : 'bg-card-purple'}`} />
               {item.title}
             </h3>
             <p className="text-foreground/80 leading-relaxed">{item.content}</p>
@@ -47,15 +53,15 @@ const LearningSection = () => {
         <h3 className="text-xl font-bold text-white mb-4">给新伙伴的建议</h3>
         <div className="space-y-3">
           <div className="flex items-start gap-3 bg-white/10 rounded-xl p-4">
-            <CheckCircle2 className="w-5 h-5 text-white/60 mt-0.5 flex-shrink-0" />
+            <CheckCircle2 className={`w-5 h-5 ${adviceColors[0]} mt-0.5 flex-shrink-0`} />
             <p className="text-white/85">一定要动手！眼睛看懂和亲手操作是两回事。</p>
           </div>
           <div className="flex items-start gap-3 bg-white/10 rounded-xl p-4">
-            <CheckCircle2 className="w-5 h-5 text-white/60 mt-0.5 flex-shrink-0" />
+            <CheckCircle2 className={`w-5 h-5 ${adviceColors[1]} mt-0.5 flex-shrink-0`} />
             <p className="text-white/85">完整听完每一节课，认真完成每一次作业，才能真正把知识转化为能力。</p>
           </div>
           <div className="flex items-start gap-3 bg-white/10 rounded-xl p-4">
-            <CheckCircle2 className="w-5 h-5 text-white/60 mt-0.5 flex-shrink-0" />
+            <CheckCircle2 className={`w-5 h-5 ${adviceColors[2]} mt-0.5 flex-shrink-0`} />
             <p className="text-white/85">学习 AI 编程没有捷径，唯有持续实践与迭代。</p>
           </div>
         </div>

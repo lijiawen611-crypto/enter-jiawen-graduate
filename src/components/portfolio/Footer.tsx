@@ -1,34 +1,26 @@
-import { Github, ExternalLink, Heart } from "lucide-react";
+import { MessageCircle, Mail, Heart } from "lucide-react";
 
 const Footer = () => {
   return (
     <footer id="links" className="py-8">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-        <a
-          href="https://github.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="card-dark rounded-3xl p-6 flex items-center justify-between group cursor-pointer transition-all duration-300 hover:scale-[1.02]"
-        >
+        <div className="card-dark rounded-3xl p-6 flex items-center justify-between group transition-all duration-300 hover:scale-[1.02]">
           <div>
-            <span className="text-xs uppercase tracking-widest text-white/60">SOURCE CODE</span>
-            <h3 className="text-xl font-bold text-white mt-2">GitHub 仓库</h3>
+            <span className="text-xs uppercase tracking-widest text-card-purple">WECHAT</span>
+            <h3 className="text-xl font-bold text-white mt-2">微信</h3>
+            <p className="text-white/70 mt-1">13896181692</p>
           </div>
-          <Github className="w-10 h-10 text-white/40 group-hover:text-white transition-colors" />
-        </a>
+          <MessageCircle className="w-10 h-10 text-card-purple" />
+        </div>
 
-        <a
-          href="https://vercel.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="card-lime rounded-3xl p-6 flex items-center justify-between group cursor-pointer transition-all duration-300 hover:scale-[1.02]"
-        >
+        <div className="card-lime rounded-3xl p-6 flex items-center justify-between group transition-all duration-300 hover:scale-[1.02]">
           <div>
-            <span className="text-xs uppercase tracking-widest text-foreground/60">LIVE DEMO</span>
-            <h3 className="text-xl font-bold text-foreground mt-2">Vercel 部署</h3>
+            <span className="text-xs uppercase tracking-widest text-foreground/60">EMAIL</span>
+            <h3 className="text-xl font-bold text-foreground mt-2">邮箱</h3>
+            <p className="text-foreground/70 mt-1">lijiawen611@gmail.com</p>
           </div>
-          <ExternalLink className="w-10 h-10 text-foreground/40 group-hover:text-foreground transition-colors" />
-        </a>
+          <Mail className="w-10 h-10 text-foreground/60" />
+        </div>
       </div>
 
       <div className="text-center space-y-2">
