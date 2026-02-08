@@ -5,7 +5,7 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
+    --background: 220 14% 96%;
     --foreground: 222.2 84% 4.9%;
 
     --card: 0 0% 100%;
@@ -33,7 +33,14 @@
     --input: 214.3 31.8% 91.4%;
     --ring: 222.2 84% 4.9%;
 
-    --radius: 0.5rem;
+    --radius: 1.25rem;
+
+    /* Custom Theme Colors */
+    --card-dark: 0 0% 8%;
+    --card-purple: 280 60% 75%;
+    --card-lime: 78 65% 70%;
+    --card-gray: 0 0% 95%;
+    --heart-red: 0 85% 60%;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -43,13 +50,6 @@
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
     --sidebar-ring: 217.2 91.2% 59.8%;
-
-    /* Atra Luxury Theme */
-    --atra-lavender: 30 15% 72%;
-    --atra-grey: 30 10% 65%;
-    --atra-warm-beige: 30 20% 75%;
-    --atra-neon: 142 90% 50%;
-    --atra-glass: 30 15% 70%;
   }
 
   .dark {
@@ -88,22 +88,28 @@
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
-
-    /* Atra Luxury Theme - Dark */
-    --atra-lavender: 30 15% 72%;
-    --atra-grey: 30 10% 65%;
-    --atra-warm-beige: 30 20% 75%;
-    --atra-neon: 142 90% 50%;
-    --atra-glass: 30 15% 70%;
   }
 }
 
 @layer components {
-  .glass-panel {
-    background: rgba(180, 170, 160, 0.35);
-    backdrop-filter: blur(24px);
-    -webkit-backdrop-filter: blur(24px);
-    border-left: 1px solid rgba(255, 255, 255, 0.1);
+  .card-dark {
+    background: hsl(var(--card-dark));
+    color: white;
+  }
+  
+  .card-purple {
+    background: hsl(var(--card-purple));
+    color: hsl(var(--card-dark));
+  }
+  
+  .card-lime {
+    background: hsl(var(--card-lime));
+    color: hsl(var(--card-dark));
+  }
+  
+  .card-gray {
+    background: hsl(var(--card-gray));
+    color: hsl(var(--card-dark));
   }
 }
 
@@ -117,9 +123,61 @@
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 html,
 body,
 #root {
   width: 100%;
-  height: 100%;
+  min-height: 100%;
+}
+
+/* Firework animations */
+@keyframes firework {
+  0% { transform: translate(var(--x), var(--initialY)); width: 0.5vmin; opacity: 1; }
+  50% { width: 0.5vmin; opacity: 1; }
+  100% { width: 0.5vmin; transform: translate(var(--x), var(--finalY)); opacity: 0; }
+}
+
+@keyframes firework-particle {
+  0%, 50% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--px), var(--py)); }
+}
+
+.firework {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  animation: firework-particle 1.5s ease-out forwards;
+}
+
+/* Arc text animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.arc-letter {
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.arc-letter:hover {
+  color: hsl(var(--card-purple));
+  transform: scale(1.2) translateY(-5px);
+}
+
+/* Heartbeat animation */
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.1); }
+  50% { transform: scale(1); }
+  75% { transform: scale(1.1); }
+}
+
+.heart-beat {
+  animation: heartbeat 1.5s ease-in-out infinite;
 }

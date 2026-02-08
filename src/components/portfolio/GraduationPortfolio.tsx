@@ -1,5 +1,6 @@
+import Navigation from "./Navigation";
+import ArcTitle from "./ArcTitle";
 import HeroCard from "./HeroCard";
-import AboutSection from "./AboutSection";
 import ProjectSection from "./ProjectSection";
 import LearningSection from "./LearningSection";
 import ThanksSection from "./ThanksSection";
@@ -7,19 +8,13 @@ import Footer from "./Footer";
 
 const GraduationPortfolio = () => {
   return (
-    <div className="w-full min-h-screen relative">
-      {/* Background with gradient */}
-      <div 
-        className="fixed inset-0 z-0"
-        style={{
-          background: 'linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--muted)) 100%)',
-        }}
-      />
+    <div className="w-full min-h-screen bg-background">
+      <Navigation />
       
       {/* Content */}
-      <div className="relative z-10">
+      <div className="max-w-6xl mx-auto px-6 pt-24">
+        <ArcTitle />
         <HeroCard />
-        <AboutSection />
         <ProjectSection />
         <LearningSection />
         <ThanksSection />
