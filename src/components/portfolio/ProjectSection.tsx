@@ -32,7 +32,7 @@ const ProjectSection = () => {
                   <li className="flex items-start gap-2">
                     <span className="text-primary mt-1">•</span>
                     <span className="text-foreground/80">
-                      <span className="font-semibold text-foreground">视野固化与创新瓶颈：</span>长期 "埋头做事"，思维易局限于岗位传统做法，难以接触新思想、新工具，缺乏创新 "燃料"。
+                      <span className="font-semibold text-foreground">视野固化与创新瓶颈：</span>长期「埋头做事」，思维易局限于岗位传统做法，难以接触新思想、新工具，缺乏创新「燃料」。
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
@@ -53,7 +53,7 @@ const ProjectSection = () => {
               <div className="space-y-3">
                 <h3 className="text-2xl font-semibold text-foreground">解决方案与价值</h3>
                 <p className="text-foreground/90 leading-relaxed">
-                  我的方案是：一个专注人力资源领域的 <span className="font-semibold text-foreground">"行业周报" 网页产品（MVP 版本）</span>。它的核心价值在于：
+                  我的方案是：一个专注人力资源领域的 <span className="font-semibold text-foreground">「行业周报」网页产品（MVP 版本）</span>。它的核心价值在于：
                 </p>
                 <div className="grid md:grid-cols-2 gap-4 mt-4">
                   <div className="p-4 bg-primary/5 rounded-lg border border-primary/20">
@@ -71,7 +71,7 @@ const ProjectSection = () => {
                       <h4 className="font-semibold text-foreground">拓宽个人视野与成长</h4>
                     </div>
                     <p className="text-sm text-foreground/80">
-                      跳出日常执行的 "深井"，快速俯瞰行业全景与技术迭代；持续输入新案例，为工作方法优化提供外部参照。
+                      跳出日常执行的「深井」，快速俯瞰行业全景与技术迭代；持续输入新案例，为工作方法优化提供外部参照。
                     </p>
                   </div>
                   <div className="p-4 bg-primary/5 rounded-lg border border-primary/20">
@@ -80,7 +80,7 @@ const ProjectSection = () => {
                       <h4 className="font-semibold text-foreground">链接个人价值与组织贡献</h4>
                     </div>
                     <p className="text-sm text-foreground/80">
-                      从执行者转变为内部行业信息 "整理者" 和 "传播者"，为团队贡献价值；引入外部转型实践，为公司战略讨论提供具象参考。
+                      从执行者转变为内部行业信息「整理者」和「传播者」，为团队贡献价值；引入外部转型实践，为公司战略讨论提供具象参考。
                     </p>
                   </div>
                   <div className="p-4 bg-primary/5 rounded-lg border border-primary/20">
