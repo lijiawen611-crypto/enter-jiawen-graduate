@@ -15,7 +15,7 @@ const AboutSection = () => {
           
           <div className="space-y-4 text-foreground/90 leading-relaxed">
             <p>
-              我与 AI 的缘分始于 2024 年初，算是较早接触的一批人，但中间因种种原因暂停学习，导致知识脱节，直到从第 2 期微推 AI 系列课程开始，才重新点燃对 AI 的热情，同时也深感焦虑 —— 明明起步很早，却感觉自己落后太多。
+              我与 AI 的缘分始于 2024 年初，算是较早接触的一批人，但中间因种种原因暂停学习，导致知识脱节，直到从第 2 期 way to AGI 系列课程开始，才重新点燃对 AI 的热情，同时也深感焦虑 —— 明明起步很早，却感觉自己落后太多。
             </p>
             <p>
               我始终在<span className="font-semibold text-foreground">不断学习、不断拥抱 AI</span>，既害怕被时代抛弃，又对新技术充满好奇与热情，是一个在焦虑与热爱中持续成长的实践者。
