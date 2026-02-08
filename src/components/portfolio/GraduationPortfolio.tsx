@@ -12,7 +12,7 @@ const GraduationPortfolio = () => {
       <Navigation />
       
       {/* Content */}
-      <div className="max-w-6xl mx-auto px-6 pt-24">
+      <div className="max-w-5xl mx-auto px-4 md:px-6 pt-24 pb-8">
         <ArcTitle />
         <HeroCard />
         <ProjectSection />

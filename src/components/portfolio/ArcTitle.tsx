@@ -7,23 +7,21 @@ const ArcTitle = () => {
 
   // Calculate arc position for each letter
   const getTransform = (index: number, total: number) => {
-    const angle = ((index - total / 2) * 3.5); // Spread letters in arc
-    const radius = 300; // Arc radius
-    const y = Math.abs(angle) * 0.8; // Vertical offset to create arc effect
+    const angle = (index - total / 2) * 3; // Spread letters in arc
+    const y = Math.abs(angle) * 0.6; // Vertical offset to create arc effect
     
     return {
       transform: `translateY(${y}px)`,
-      animationDelay: `${index * 0.05}s`,
     };
   };
 
   return (
-    <div className="text-center py-8 select-none">
+    <div className="text-center py-4 select-none">
       <div className="flex justify-center items-end flex-wrap gap-0">
         {letters.map((letter, index) => (
           <span
             key={index}
-            className="arc-letter text-3xl md:text-5xl font-bold text-foreground cursor-default"
+            className="arc-letter text-2xl md:text-4xl font-bold text-foreground cursor-default"
             style={getTransform(index, letters.length)}
             onMouseEnter={() => setHoveredIndex(index)}
             onMouseLeave={() => setHoveredIndex(null)}
@@ -38,7 +36,7 @@ const ArcTitle = () => {
               }`}
               style={{
                 animation: `float ${2 + (index % 3) * 0.5}s ease-in-out infinite`,
-                animationDelay: `${index * 0.1}s`,
+                animationDelay: `${index * 0.08}s`,
               }}
             >
               {letter === " " ? "\u00A0" : letter}
