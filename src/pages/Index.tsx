@@ -1,7 +1,7 @@
-import HeroSection from "@/components/landing/HeroSection";
+import GraduationPortfolio from "@/components/portfolio/GraduationPortfolio";
 
 const Index = () => {
-  return <HeroSection />;
+  return <GraduationPortfolio />;
 };
 
 export default Index;
