@@ -19,7 +19,7 @@ const HeroCard = () => {
               大家好，我是一名<span className="font-semibold text-foreground">海归研究生</span>，回国后一直在国央企深耕，拥有 <span className="font-semibold text-foreground">10 年地产行业经验</span>，先后担任过人力和品牌专业经理。
             </p>
             <p className="text-lg">
-              这是我在<span className="font-semibold text-foreground">微推 AI 社群</span>的 AI 编程课毕业作品。
+              这是我在<span className="font-semibold text-foreground">way to AGI</span>的 AI 编程课毕业作品。
             </p>
           </div>
         </div>
